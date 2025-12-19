@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_cultivos"
+        android:title="Mis Cultivos"
+        android:icon="@android:drawable/ic_menu_my_calendar" />
+
+    <item
+        android:id="@+id/nav_guia"
+        android:title="Guía"
+        android:icon="@android:drawable/ic_menu_info_details" />
+
+    <!-- NUEVO ÍTEM DE PERFIL -->
+    <item
+        android:id="@+id/nav_perfil"
+        android:title="Mi Perfil"
+        android:icon="@android:drawable/ic_menu_myplaces" />
+</menu>
